@@ -1,0 +1,17 @@
+C:\Learn C#\OOP Portfolio Project (AI-Powered)\Smart Task Manager\src\SmartTaskManager.Infrastructure\obj\Debug\net10.0\SmartTaskManager.Infrastructure.csproj.AssemblyReference.cache
+C:\Learn C#\OOP Portfolio Project (AI-Powered)\Smart Task Manager\src\SmartTaskManager.Infrastructure\obj\Debug\net10.0\SmartTaskManager.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\OOP Portfolio Project (AI-Powered)\Smart Task Manager\src\SmartTaskManager.Infrastructure\obj\Debug\net10.0\SmartTaskManager.Infrastructure.AssemblyInfoInputs.cache
+C:\Learn C#\OOP Portfolio Project (AI-Powered)\Smart Task Manager\src\SmartTaskManager.Infrastructure\obj\Debug\net10.0\SmartTaskManager.Infrastructure.AssemblyInfo.cs
+C:\Learn C#\OOP Portfolio Project (AI-Powered)\Smart Task Manager\src\SmartTaskManager.Infrastructure\obj\Debug\net10.0\SmartTaskManager.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Learn C#\OOP Portfolio Project (AI-Powered)\Smart Task Manager\src\SmartTaskManager.Infrastructure\bin\Debug\net10.0\SmartTaskManager.Infrastructure.deps.json
+C:\Learn C#\OOP Portfolio Project (AI-Powered)\Smart Task Manager\src\SmartTaskManager.Infrastructure\bin\Debug\net10.0\SmartTaskManager.Infrastructure.dll
+C:\Learn C#\OOP Portfolio Project (AI-Powered)\Smart Task Manager\src\SmartTaskManager.Infrastructure\bin\Debug\net10.0\SmartTaskManager.Infrastructure.pdb
+C:\Learn C#\OOP Portfolio Project (AI-Powered)\Smart Task Manager\src\SmartTaskManager.Infrastructure\bin\Debug\net10.0\SmartTaskManager.Application.dll
+C:\Learn C#\OOP Portfolio Project (AI-Powered)\Smart Task Manager\src\SmartTaskManager.Infrastructure\bin\Debug\net10.0\SmartTaskManager.Domain.dll
+C:\Learn C#\OOP Portfolio Project (AI-Powered)\Smart Task Manager\src\SmartTaskManager.Infrastructure\bin\Debug\net10.0\SmartTaskManager.Application.pdb
+C:\Learn C#\OOP Portfolio Project (AI-Powered)\Smart Task Manager\src\SmartTaskManager.Infrastructure\bin\Debug\net10.0\SmartTaskManager.Domain.pdb
+C:\Learn C#\OOP Portfolio Project (AI-Powered)\Smart Task Manager\src\SmartTaskManager.Infrastructure\obj\Debug\net10.0\SmartTas.09FE277C.Up2Date
+C:\Learn C#\OOP Portfolio Project (AI-Powered)\Smart Task Manager\src\SmartTaskManager.Infrastructure\obj\Debug\net10.0\SmartTaskManager.Infrastructure.dll
+C:\Learn C#\OOP Portfolio Project (AI-Powered)\Smart Task Manager\src\SmartTaskManager.Infrastructure\obj\Debug\net10.0\refint\SmartTaskManager.Infrastructure.dll
+C:\Learn C#\OOP Portfolio Project (AI-Powered)\Smart Task Manager\src\SmartTaskManager.Infrastructure\obj\Debug\net10.0\SmartTaskManager.Infrastructure.pdb
+C:\Learn C#\OOP Portfolio Project (AI-Powered)\Smart Task Manager\src\SmartTaskManager.Infrastructure\obj\Debug\net10.0\ref\SmartTaskManager.Infrastructure.dll

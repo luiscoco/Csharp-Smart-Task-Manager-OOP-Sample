@@ -1,0 +1,56 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "SmartTaskManager.Infrastructure/1.0.0": {
+        "dependencies": {
+          "SmartTaskManager.Application": "1.0.0",
+          "SmartTaskManager.Domain": "1.0.0"
+        },
+        "runtime": {
+          "SmartTaskManager.Infrastructure.dll": {}
+        }
+      },
+      "SmartTaskManager.Application/1.0.0": {
+        "dependencies": {
+          "SmartTaskManager.Domain": "1.0.0"
+        },
+        "runtime": {
+          "SmartTaskManager.Application.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "SmartTaskManager.Domain/1.0.0": {
+        "runtime": {
+          "SmartTaskManager.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SmartTaskManager.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SmartTaskManager.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SmartTaskManager.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
